@@ -36,7 +36,7 @@ If you'd like to come to one, dates go under [What's coming up](../README.md#wha
 > It runs even if only a few people sign up.
 > If you're under 18, please come with a parent or guardian.
 > If you need something to take part, like step-free entry or large print, tell me by [date] and I'll do my best.
-> Everybody who comes agrees to our code of conduct: [link].
+> Everybody who comes agrees to our code of conduct: https://github.com/n8watkins/ai-workbench/blob/main/CODE_OF_CONDUCT.md
 > Questions, or a problem that day? [your name], [phone or email].
 >
 > AI Workbench is an independent community project, and it isn't run or endorsed by OpenAI, Anthropic, Google or NVIDIA.
