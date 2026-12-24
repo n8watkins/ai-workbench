@@ -1,0 +1,13 @@
+{
+  "name": "ai-workbench-covers",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "draw": "node draw.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "playwright": "^1.63.0"
+  }
+}
