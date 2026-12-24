@@ -57,3 +57,5 @@ and wait for my answer each time.
 ```
 
 For a library date, end the last line of the listing with "Google, NVIDIA or the library", because people will assume the library is behind it.
+Some libraries want their own wording.
+Pasadena's is "This program is not sponsored by the Pasadena Public Library."

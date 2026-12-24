@@ -51,5 +51,7 @@ ChatGPT isn't meant for children under 13, and anyone from 13 to 17 needs a pare
 So a teenager should come with a parent and use ChatGPT, and with a younger child the parent does the typing.
 
 For a library date, end the last line of the listing with "Google, NVIDIA or the library", because people will assume the library is behind it.
+Some libraries want their own wording.
+Pasadena's is "This program is not sponsored by the Pasadena Public Library."
 
 If somebody can't think of a task, ask them what they typed twice this week.

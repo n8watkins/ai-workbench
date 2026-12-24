@@ -111,7 +111,8 @@ Copy the answer into the notes app on your phone, so you can still find it if th
 If you're on a laptop, email it to yourself.
 
 If you end up using it every week, ChatGPT and Claude both let you set up a Project on their free plans, which keeps your instructions and example files in one place.
-Gemini's version is called Gems or skills, because Google has been moving from one name to the other.
+Gemini's version is called skills, and it used to be called Gems.
+If you're under 18, it may still say Gems.
 
 ## 7. Prove it on a second example
 
@@ -134,4 +135,4 @@ Write these three down somewhere you'll see them again:
 Menu names and free plans were checked in December 2026 against the help pages for
 ChatGPT ([setting](https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt), [projects](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)),
 Claude ([setting](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings), [projects](https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects)) and
-Gemini ([setting](https://support.google.com/gemini/answer/13278892), [Gems and skills](https://support.google.com/gemini/answer/18560919)).
+Gemini ([setting](https://support.google.com/gemini/answer/13278892), [skills](https://support.google.com/gemini/answer/18560919)).
